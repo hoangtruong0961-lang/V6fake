@@ -615,7 +615,7 @@ ${relevantMemories}
   // 1.2 StoryBible facts (RAG)
   if (
     contextItems.storyBible &&
-    storyBibleEntries &&
+    Array.isArray(storyBibleEntries) &&
     storyBibleEntries.length > 0
   ) {
     storyBibleEntries.forEach((entry) => {

@@ -924,7 +924,7 @@ export const gameplayAiService = {
           processedLorebook, // NEW: Pass Regexed Lorebook
           history, // Pass history for dryRun
           worldData.tavoVars || {}, // Pass tavoVars
-          storyBibleFacts, // NEW: StoryBible facts
+          sbVectors, // NEW: StoryBible facts
         );
 
       // Determine effective proxy and model
